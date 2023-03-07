@@ -1,6 +1,11 @@
 Welcome to the DSD wiki!
 
-| serial no | name |
+| Serial no | Contents |
 | --------- | ---- |
-| 1         | sameeksha |
-| 2         | xyz   |
+| 1      |  |
+| 2         |  |
+| | |
+| | |
+| | |
+| | |
+| | |
