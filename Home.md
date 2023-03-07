@@ -2,7 +2,7 @@ Welcome to the DSD wiki!
 
 | Serial no | Contents |
 | --------- | ---- |
-| 1      |  |
+| 1      | [BINARY AND GRAY CODE](https://github.com/Sameekshapu/DSD/wiki/BINARY-AND-GRAY-CODE) |
 | 2         |  |
 | | |
 | | |
