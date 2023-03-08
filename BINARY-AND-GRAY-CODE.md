@@ -56,6 +56,11 @@ In this conversion the input straight binary number can easily be converted to i
 
 ![image](https://user-images.githubusercontent.com/109358747/223625013-1dcf2731-48ac-4989-a85e-35e09bf65040.png)
 
+![image](https://user-images.githubusercontent.com/109358747/223625194-3bd74932-7a2b-4201-ab23-e76b86d84021.png)
+
+![image](https://user-images.githubusercontent.com/109358747/223625318-73c71617-1c53-41ed-ba6c-5f9f9c674b01.png)
+
+
 
 
  
