@@ -44,6 +44,19 @@ In this conversion the input straight binary number can easily be converted to i
 
 ![Capture](https://user-images.githubusercontent.com/109358747/223619189-58fac759-e389-4f22-bf0e-bf45edb2f398.JPG)
 
+![image](https://user-images.githubusercontent.com/109358747/223623862-953736f8-adf6-49da-92a3-d4e8f7392c2e.png)![image](https://user-images.githubusercontent.com/109358747/223624085-8c2a5b59-b318-4a63-8421-3e439bb50b5d.png)
+
+![image](https://user-images.githubusercontent.com/109358747/223624318-05e2abc7-8a78-42e3-9c14-971c5d7a295e.png)
+
+
+![image](https://user-images.githubusercontent.com/109358747/223624602-59b20943-c00f-43f2-9203-6976a8fb2c9b.png)
+
+![image](https://user-images.githubusercontent.com/109358747/223624734-ec3b9859-a390-4355-8f9e-b3b54c404c5d.png)
+![image](https://user-images.githubusercontent.com/109358747/223624842-a9259f0a-1315-411d-a133-16a1b525208f.png)
+
+![image](https://user-images.githubusercontent.com/109358747/223625013-1dcf2731-48ac-4989-a85e-35e09bf65040.png)
+
+
 
  
 
