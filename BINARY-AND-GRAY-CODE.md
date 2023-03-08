@@ -44,7 +44,21 @@ In this conversion the input straight binary number can easily be converted to i
 
 ![Capture](https://user-images.githubusercontent.com/109358747/223619189-58fac759-e389-4f22-bf0e-bf45edb2f398.JPG)
 
+Fig 1. Binary to Gray Conversion
+
+Gray to Binary Conversion
+
+1. The Gray code can be converted to binary by a reverse process.
+2. Record the most significant bit as it is. 
+3. EX-OR binary MSB to the next bit of Gray code and record the resultant bit. 
+4. Continue the process until the LSB is recorded. 5. Convert 1011 Gray to Binary code. 
+
+![image](https://user-images.githubusercontent.com/109358747/223626006-ed49faea-6812-4e16-95a7-1ca3d95070cd.png)
+
+
 ![image](https://user-images.githubusercontent.com/109358747/223623862-953736f8-adf6-49da-92a3-d4e8f7392c2e.png)![image](https://user-images.githubusercontent.com/109358747/223624085-8c2a5b59-b318-4a63-8421-3e439bb50b5d.png)
+
+Fig 3. Truth Table for Binary to Gray Conversion
 
 ![image](https://user-images.githubusercontent.com/109358747/223624318-05e2abc7-8a78-42e3-9c14-971c5d7a295e.png)
 
@@ -55,6 +69,8 @@ In this conversion the input straight binary number can easily be converted to i
 ![image](https://user-images.githubusercontent.com/109358747/223624842-a9259f0a-1315-411d-a133-16a1b525208f.png)
 
 ![image](https://user-images.githubusercontent.com/109358747/223625013-1dcf2731-48ac-4989-a85e-35e09bf65040.png)
+
+Fig 7. K-Map for Reduced Boolean Expression of each output
 
 ![image](https://user-images.githubusercontent.com/109358747/223625194-3bd74932-7a2b-4201-ab23-e76b86d84021.png)
 
