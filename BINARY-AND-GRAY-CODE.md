@@ -13,6 +13,8 @@ The digital system used may be capable of processing the data in straight binary
 In Gray code, if we go from one decimal number to the next, only one bit of the gray code changes. Because of this feature, the amount of switching is minimized and the reliability of the switching systems is improved.
 The advantage of grey code over binary is only one-bit changes for each step. This will be useful in circuits that are sensitive to glitches.
 
+
+
 ### Disadvantages
 The major disadvantage of binary number is difficult to read and write for humans because of large number of binary of a equivalent decimal number.
 
@@ -39,6 +41,10 @@ In this conversion the input straight binary number can easily be converted to i
 2. EX-OR this bit to the next position bit, record the resultant bit. 
 3. Record successive EX-ORed bits until completed.
 4. Convert 0011 binary to Gray. 
+
+![Capture](https://user-images.githubusercontent.com/109358747/223619189-58fac759-e389-4f22-bf0e-bf45edb2f398.JPG)
+
+
  
 
 
